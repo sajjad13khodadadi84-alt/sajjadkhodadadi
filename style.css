@@ -294,3 +294,252 @@ footer .footer {
 .footer .po {
     margin: 20px;
 }
+/* =========================
+   Responsive Design
+   ========================= */
+
+/* Tablet */
+@media (max-width: 900px) {
+
+    header {
+        width: calc(100% - 20px);
+        margin: 10px;
+        padding: 18px;
+    }
+
+    header ul {
+        gap: 30px;
+        margin-right: 10px;
+    }
+
+    .main-1 {
+        padding: 60px 30px;
+        gap: 40px;
+    }
+
+    #img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .main-2 p {
+        width: 90%;
+    }
+
+    .main-3 .main-3-fl {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-3 .main-3-sec {
+        margin: 25px;
+    }
+
+    .main-3 .title {
+        margin: 60px auto 20px;
+        display: table;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    body {
+        font-size: 15px;
+        overflow-x: hidden;
+    }
+
+    /* Header */
+
+    header {
+        width: calc(100% - 20px);
+        margin: 10px;
+        padding: 15px;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    header h2 {
+        margin-left: 0;
+        font-size: 20px;
+    }
+
+    header ul {
+        width: 100%;
+        margin-right: 0;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    header ul li a {
+        font-size: 14px;
+    }
+
+
+    /* Main Section 1 */
+
+    .main-1 {
+        flex-direction: column-reverse;
+        padding: 50px 20px;
+        text-align: center;
+        gap: 35px;
+
+        background: linear-gradient(
+            20deg,
+            #2e1425da,
+            rgba(108, 48, 110, 0.932),
+            rgba(107, 17, 66, 0.788)
+        );
+
+        color: white;
+    }
+
+    #img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .main-1 .main-title {
+        width: 100%;
+    }
+
+    .main-1 .main-title h4 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .main-title .main-1-p {
+        font-size: 17px;
+        margin: 0 0 25px;
+    }
+
+    .main-title .main-1-p1 {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto 30px;
+        line-height: 1.8;
+    }
+
+    .main-1 .main-title button {
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+
+
+    /* About */
+
+    .main-2 {
+        margin: 20px 10px;
+        padding: 30px 20px;
+    }
+
+    .main-2 h5 {
+        font-size: 20px;
+    }
+
+    .main-2 p {
+        width: 100%;
+        line-height: 1.9;
+    }
+
+
+    /* Projects */
+
+    .main-3 {
+        width: 100%;
+    }
+
+    .main-3 .title {
+        margin: 50px auto 10px;
+        display: table;
+        font-size: 20px;
+    }
+
+    .main-3 .main-3-fl {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main-3 .main-3-sec {
+        width: calc(100% - 40px);
+        max-width: 350px;
+        margin: 20px 0;
+        padding: 15px;
+    }
+
+    .main-3 .imge {
+        width: 100%;
+        margin: 0;
+        border-radius: 20px;
+    }
+
+    .main-3 .main-3-fl .main-3-p {
+        font-size: 24px;
+        margin: 20px 0;
+    }
+
+    .main-3 .main-3-p1 {
+        line-height: 1.7;
+    }
+
+
+    /* Footer */
+
+    footer .footer {
+        margin: 20px 10px;
+        padding: 30px 15px;
+    }
+
+    .footer h3 {
+        font-size: 20px;
+    }
+
+    .footer .social-links {
+        margin-top: 30px;
+    }
+
+    .footer .po {
+        margin: 10px;
+    }
+
+    .copyright {
+        font-size: 13px;
+        padding: 0 10px;
+    }
+}
+
+
+/* Very Small Phones */
+
+@media (max-width: 380px) {
+
+    header h2 {
+        font-size: 18px;
+    }
+
+    header ul {
+        gap: 10px;
+    }
+
+    header ul li a {
+        font-size: 13px;
+    }
+
+    #img {
+        width: 210px;
+        height: 210px;
+    }
+
+    .main-1 .main-title h4 {
+        font-size: 21px;
+    }
+
+    .main-3 .main-3-sec {
+        width: calc(100% - 30px);
+    }
+
+}
+
