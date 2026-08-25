@@ -22,12 +22,7 @@ ul {
 /* header style*/
 
 header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100dvh;
-    height: 8dvh;
-    z-index: 1000;
+  
     width: 98.5%;
     background: white;
     display: flex;
